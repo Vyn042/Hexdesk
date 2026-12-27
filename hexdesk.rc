@@ -1,0 +1,8 @@
+1               ICON   "assets/hex.ico"
+HEX_LOGO        RCDATA "assets/hex-logo.png"
+POPPINS_BOLD    RCDATA "assets/fonts/Poppins-Bold.ttf"
+POPPINS_SEMI    RCDATA "assets/fonts/Poppins-SemiBold.ttf"
+POPPINS_MEDIUM  RCDATA "assets/fonts/Poppins-Medium.ttf"
+JETBRAINS_MONO  RCDATA "assets/fonts/JetBrainsMono-Medium.ttf"
+OFL_POPPINS     RCDATA "assets/fonts/LICENSES/Poppins-OFL.txt"
+OFL_JETBRAINS   RCDATA "assets/fonts/LICENSES/JetBrainsMono-OFL.txt"
